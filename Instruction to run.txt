@@ -1,0 +1,29 @@
+# Instructions to Install and Run AR-Shopsy
+
+## 1. Prerequisites
+Ensure you have Node.js and npm (Node Package Manager) installed on your system. You can download it from [https://nodejs.org/](https://nodejs.org/).
+
+## 2. Installation Steps
+1. Open your terminal or command prompt.
+2. Navigate to the project directory:
+   `cd path/to/AR-Shopsy`
+3. Install the required project dependencies by running:
+   `npm install`
+
+## 3. Running the Project
+Once the installation is complete, you can start the development server:
+1. Run the following command:
+   `npm start`
+2. The application will start and should automatically open in your default web browser. If it does not, you can manually access it by navigating to:
+   `http://localhost:3000`
+
+## 4. Result and Output Format
+- The project generates a Web Application running locally.
+- The UI features a modern e-commerce interface built using React.js and Tailwind CSS.
+- The core functionality revolves around Augmented Reality (AR) shopping experiences. Users can view 3D models of products in their real-world environment using their device's camera.
+- Data such as wishlist items or feedback might be maintained in local state or connected to a backend depending on current configurations.
+- The final product bundle can be built by running `npm run build`, which will create a `build/` directory containing static files (HTML, CSS, JS) ready for production deployment.
+
+## 5. Other Relevant Details
+- Tech Stack: React.js, Tailwind CSS, @google/model-viewer, Framer Motion, and GSAP.
+- The application relies on `dockerfile` if you want to containerize the app.
